@@ -1,0 +1,17 @@
+body {
+    padding: 10xp;
+    margin: 0;
+    background-color: aquamarine;
+    color: aqua;
+    font-size:Arial, sans-serif;
+}
+/" Статья "/
+.post {
+    background-color: azure;
+    padding: 25px;
+    border: 15px;
+    margin-top: 20px ;
+    margin-bottom: 20px;
+    display: flex;
+    box-shadow: 0 spx 20px white (0, 0, 0, 0.25)
+}
